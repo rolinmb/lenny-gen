@@ -1,5 +1,6 @@
+/node_modules/
 /__pycache__/
 /public/__pycache__
-/node_modules/
+/public/builds
 .vscode
 package-lock.json

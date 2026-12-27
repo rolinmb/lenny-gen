@@ -1,18 +1,17 @@
 {
   "name": "lenny-gen",
-  "version": "1.0.0",
-  "description": "",
+  "version": "0.1.0",
+  "description": "infinitely many lenny",
   "type": "module",
   "scripts": {
-    "dev": "python server.py",
-    "build": "node build.mjs"
+    "dev:0": "python server_v0.py",
+    "build:0": "node build_v0.mjs"
   },
   "private": true,
   "license": "ISC",
   "devDependencies": {
     "esbuild": "^0.28.2"
   },
-  "main": "index.js",
   "keywords": [],
-  "author": ""
+  "author": "rolin m. blake"
 }
